@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Lecture 2 - Operators & Conditional Statements</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(to right,#f8fafc,#e0f2fe);
+padding:40px;
+color:#1e293b;
+line-height:1.6;
+}
+
+/* MAIN HEADINGS */
+
+h1{
+text-align:center;
+color:#0f172a;
+border-bottom:4px solid #2563eb;
+padding-bottom:10px;
+margin-top:30px;
+margin-bottom:25px;
+}
+
+/* SUB HEADINGS */
+
+h2{
+color:#1d4ed8;
+margin-top:30px;
+margin-bottom:10px;
+}
+
+h3{
+color:#0f766e;
+margin-top:25px;
+}
+
+h4{
+color:#9333ea;
+margin-top:20px;
+}
+
+/* PARAGRAPH */
+
+p{
+font-size:18px;
+margin-top:10px;
+}
+
+/* LIST */
+
+ul{
+margin-top:10px;
+margin-left:25px;
+}
+
+li{
+margin:6px 0;
+}
+
+/* CODE BOX */
+
+.code-box{
+background:#0f172a;
+color:#22c55e;
+padding:18px;
+border-radius:6px;
+margin-top:15px;
+font-size:16px;
+overflow-x:auto;
+}
+
+/* LINKS */
+
+a{
+display:inline-block;
+margin-top:12px;
+padding:8px 14px;
+text-decoration:none;
+color:white;
+background-color:#2563eb;
+font-size:18px;
+border-radius:4px;
+border:1px solid #1e40af;
+transition:0.3s;
+}
+
+a:hover{
+background-color:#1e40af;
+}
+
+/* PRACTICE SECTION */
+
+.practice-box{
+margin-top:20px;
+padding:20px;
+background:#fef9c3;
+border-left:6px solid #facc15;
+}
+
+.practice-box h3{
+color:#b45309;
+}
+
+.practice-box ul li{
+background:#fff7ed;
+padding:6px;
+border-left:4px solid #fb923c;
+margin-bottom:6px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Operators & Conditional Statements</h1>
+
+<h2>Comments in JavaScript</h2>
+
+<p>
+Comments are parts of the code that are not executed by JavaScript.
+They are used to explain the code and make it easier to understand.
+</p>
+
+<div class="code-box">
+<pre>
+// This is a single line comment
+
+/* This is a
+multi-line comment */
+</pre>
+</div>
+
+<br>
+
+<a href="http://127.0.0.1:5500/Lecture%202/CommentsJs.html">Comments in JavaScript</a>
+
+<h2>Operators in JavaScript</h2>
+
+<p><b>Operators</b> are used to perform operations on data.</p>
+
+<h3>1. Arithmetic Operators</h3>
+
+<p>Used to perform mathematical operations on values.</p>
+
+<ul>
+<li>Addition (+)</li>
+<li>Subtraction (-)</li>
+<li>Multiplication (*)</li>
+<li>Division (/)</li>
+<li>Modulus (%)</li>
+<li>Exponentiation (**)</li>
+<li>Increment (++)</li>
+<li>Decrement (--)</li>
+</ul>
+
+<a href="http://127.0.0.1:5500/Operators.html">Arithmetic Operators</a>
+
+<h3>2. Assignment Operators</h3>
+
+<p>Used to assign values to variables.</p>
+
+<ul>
+<li>Assignment (=)</li>
+<li>Add and Assign (+=)</li>
+<li>Subtract and Assign (-=)</li>
+<li>Multiply and Assign (*=)</li>
+<li>Modulus and Assign (%=)</li>
+<li>Exponentiation and Assign (**=)</li>
+</ul>
+
+<a href="http://127.0.0.1:5500/Lecture%202/AssignmentOp.html">Assignment Operators</a>
+
+<h3>3. Comparison Operators</h3>
+
+<p>Used to compare two values. The result is always true or false.</p>
+
+<ul>
+<li>Equal to (==)</li>
+<li>Not equal to (!=)</li>
+<li>Equal value and type (===)</li>
+<li>Not equal value and type (!==)</li>
+<li>Greater than (>)</li>
+<li>Greater than or equal to (>=)</li>
+<li>Less than (<)</li>
+<li>Less than or equal to (<=)</li>
+</ul>
+
+<a href="http://127.0.0.1:5500/Lecture%202/ComparisonOp.html">Comparison Operators</a>
+
+<h3>4. Logical Operators</h3>
+
+<p>Used to perform logical operations between conditions.</p>
+
+<ul>
+<li>Logical AND (&&)</li>
+<li>Logical OR (||)</li>
+<li>Logical NOT (!)</li>
+</ul>
+
+<a href="http://127.0.0.1:5500/LogicalOp.html">Logical Operators</a>
+
+<h3>Conditional Statements</h3>
+
+<p>Used to implement conditions in the code.</p>
+
+<h4>1. if Statement</h4>
+
+<p>The <b>if</b> statement executes a block of code if the condition is true.</p>
+
+<pre class="code-box">
+let mode = "dark mode";
+let color;
+
+if (mode == "dark mode") {
+color = "black";
+}
+</pre>
+
+<h4>2. if-else Statement</h4>
+
+<pre class="code-box">
+let color;
+
+if(mode == "dark-mode"){
+color = "black";
+}
+else{
+color = "white";
+}
+</pre>
+
+<h4>3. else-if Statement</h4>
+
+<pre class="code-box">
+if (age < 18){
+console.log("Junior");
+}
+else if (age > 60){
+console.log("Senior");
+}
+else{
+console.log("Middle");
+}
+</pre>
+
+<a href="http://127.0.0.1:5500/Lecture%202/ConditionalSt.html">Conditional Statements</a>
+
+<h3>Ternary Operators</h3>
+
+<p>condition ? true output : false output</p>
+
+<pre class="code-box">
+age > 18 ? "adult" : "not adult";
+</pre>
+
+<a href="http://127.0.0.1:5500/Lecture%202/TernaryOp.html">Ternary Operators</a>
+
+<h1>MDN Docs</h1>
+
+<p>
+If you want to learn more about Ternary Operators, I suggest that you check 
+<a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a>. 
+It explains JavaScript concepts clearly and in detail.
+</p>
+
+<h1>Let's Practice</h1>
+
+<div class="practice-box">
+
+<h3>Question 1</h3>
+
+<p>
+Get the user to input a number using 
+<b>prompt("Enter a number")</b>.
+Check whether the number is a <b>multiple of 5</b> or not.
+</p>
+
+<h3>Question 2</h3>
+
+<p>
+Write a JavaScript program that gives grades to students according to their scores:
+</p>
+
+<ul>
+<li>90 - 100 : Grade A</li>
+<li>70 - 79 : Grade B</li>
+<li>60 - 69 : Grade C</li>
+<li>50 - 59 : Grade D</li>
+<li>0 - 49 : Grade F</li>
+</ul>
+
+<a href="http://127.0.0.1:5500/Let's%20Practice/index.html">Ans 1 and Ans 2</a>
+
+</div>
+
+</body>
+</html>

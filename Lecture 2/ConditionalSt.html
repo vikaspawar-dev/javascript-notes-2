@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statements</title>
+</head>
+<style>
+.conditional-box{
+    background-color: #e3f2fd; /* light blue */
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border-left: 6px solid #2196f3;
+}
+
+.conditional-box h1{
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+.conditional-box pre{
+    background-color: #111;
+    color: #00ffcc;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+    
+</style>
+<body>
+ <div class="conditional-box">
+
+<h1>Conditional Statements</h1>
+<p>Used to implement conditions in the code.</p>
+
+<h4>1. if Statement</h4>
+<p>The <b>if</b> statement executes a block of code if the condition is true.</p>
+
+<pre>
+<code>
+let mode = "dark mode";
+let color;
+
+if (mode == "dark mode") {
+    color = "black";
+}
+</code>
+</pre>
+<h4>1. if-else Statement</h4>
+<pre><code>
+    let color;
+    if(mode == "dark-mode"){
+        color = "black";
+    }
+    else{
+        color = "white";
+    }
+</code></pre>
+<br>
+<h4>3. else-if Statment</h4>
+<pre><code>
+    if (age < 18)
+    {
+        consoloe.log("Junior");
+    }
+    else if (age > 60){
+        console.log("Senior");
+    }
+    else{
+        console.log("Middle");
+    }
+</code></pre>
+<Script src="ConditionalSt.js"></Script>
+</div>
+</body>
+</html>

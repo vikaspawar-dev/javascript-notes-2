@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ternary Operator - JS Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    padding: 40px;
+}
+
+/* Notes Container */
+
+.notes-container{
+    max-width: 700px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+
+h2{
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+h3{
+    margin-top: 20px;
+    color: #34495e;
+}
+
+/* Definition */
+
+.definition{
+    font-size: 16px;
+    color: #555;
+}
+
+/* Syntax Box */
+
+.syntax-box{
+    background-color: #eef2ff;
+    padding: 12px;
+    border-left: 5px solid #4f46e5;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Code Box */
+
+.code-box{
+    background-color: #1e1e1e;
+    color: #00ff9d;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    overflow-x: auto;
+}</style>
+<body>
+
+<div class="notes-container">
+
+    <h2>Ternary Operator</h2>
+
+    <p class="definition">
+        The <b>Ternary Operator</b> is a short way to write an <b>if-else condition</b> in JavaScript.
+    </p>
+
+    <h3>Syntax</h3>
+
+    <div class="syntax-box">
+        condition ? expression_if_true : expression_if_false;
+    </div>
+
+    <h3>Example</h3>
+
+    <pre class="code-box">
+<code>
+let age = 20;
+
+let result = age > 18 ? "Adult" : "Not Adult";
+
+console.log(result);
+</code>
+    </pre>
+
+</div>
+<script src="TernaryOp.js"></script>
+</body>
+</html>
