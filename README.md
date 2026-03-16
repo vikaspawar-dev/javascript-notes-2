@@ -32,3 +32,5 @@ To learn more about JavaScript concepts, you can visit **MDN Web Docs**.
 **Vikas Pawar**
 
 Learning JavaScript and building projects.
+
+https://vikaspawar-dev.github.io/javascript-notes-2/
